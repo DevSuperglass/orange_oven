@@ -4,9 +4,15 @@ import time
 from core.modbus_conection import ModbusControl
 from styles.stiles import * 
 
+#############     OBSERVAÇÃO
+############ Esse script não está mais sendo chamado na interface pois, o processo que ela executava foi automatizado no ladder. 
+
+
 
 """ Aqui está a estrutura gráfica dos botões de AI, e também contém as funçoes que por meio dos métodos do arquivo modbus_conection 
 enviam os dados para os endereços do CLP por meio de comunicação TCP (com o protocolo MODBUS) """
+
+
 class TabAIControl(QWidget):
     def __init__(self):
         super().__init__()
@@ -47,6 +53,7 @@ class TabAIControl(QWidget):
             "AI3": 2,
             "AI4": 3
         }
+        
         adress_ai = mapa_entrada.get(
             entrada)  # Essa variável recebe o valor do dicionário conforme o get do valor inserido no combo_saida
         if ativar == "ativado":

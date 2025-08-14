@@ -20,3 +20,4 @@ QPushButton {
     padding: 5px;
 }
 """
+
